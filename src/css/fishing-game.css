@@ -1,0 +1,19 @@
+/* ARQUIVO: src/css/fishing-game.css */
+/* ESTADO: LIMPO (Tudo agora é controlado pelo JS) */
+
+:root {
+  --text-color: #333;
+  --accent-color: #FF6F00;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Verdana', sans-serif;
+  user-select: none; /* Evita seleção de texto acidental durante o jogo */
+}
+
+/* O resto do visual está sendo injetado via Javascript no componente */
